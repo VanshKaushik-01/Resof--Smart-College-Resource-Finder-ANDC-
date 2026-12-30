@@ -1,0 +1,1994 @@
+{
+ "courses": [
+  {
+   "id": "1793036824520dra",
+   "name": "B.Sc. (Honours) Botany"
+  },
+  {
+   "id": "1793036842653x5a",
+   "name": "B.Sc. (Honours) Biomedical Sciences"
+  },
+  {
+   "id": "1793036857459sr4",
+   "name": "B.Sc. (Honours) Chemistry"
+  },
+  {
+   "id": "17930368732380um",
+   "name": "B. Sc. (Honours) Computer Science"
+  },
+  {
+   "id": "1793036890099oqb",
+   "name": "B. Sc. (Honours) Electronics"
+  },
+  {
+   "id": "1793036902041bkn",
+   "name": "B. Sc. (Honours) Mathematics"
+  },
+  {
+   "id": "179303693207077t",
+   "name": "B. Sc. (Honours) Physics"
+  },
+  {
+   "id": "1793036946647d5n",
+   "name": "B. Sc. (Honours) Zoology"
+  },
+  {
+   "id": "1793036966988k10",
+   "name": "B.Com (Honours)"
+  },
+  {
+   "id": "1793036979207ipu",
+   "name": "B.Sc. Life Sciences"
+  },
+  {
+   "id": "17930369995685rg",
+   "name": "B.Sc. Physical Sciences with Chemistry"
+  },
+  {
+   "id": "1793037014167yt0",
+   "name": "B.Sc. Physical Sciences with Computer Science"
+  },
+  {
+   "id": "1793037025783i61",
+   "name": "B.Sc. Physical Sciences with Electronics "
+  },
+  {
+   "id": "1793158806221qdf",
+   "name": "M.Sc. Chemistry"
+  },
+  {
+   "id": "1793158859110kqv",
+   "name": "M.Sc. Maths"
+  }
+ ],
+ "classes": [
+  {
+   "id": "1793200013423116",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "GE",
+   "day": "Monday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793200070896uah",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "GE",
+   "day": "Tuesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793200119745nim",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "MECAHNICS THEORY",
+   "day": "Monday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "Room 02",
+   "teacher": "Prof. Rachna Joshi",
+   "year": "1st year"
+  },
+  {
+   "id": "179320018901267w",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "PC++",
+   "day": "Tuesday",
+   "start": "11:45",
+   "end": "12:45",
+   "room": "Room 09",
+   "teacher": "Mr. Nimesh Yadav",
+   "year": "1st year"
+  },
+  {
+   "id": "17932979775435i7",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "VAC",
+   "day": "Tuesday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298107289r2q",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "TCAL",
+   "day": "Wednesday",
+   "start": "09:45",
+   "end": "10:45",
+   "room": "Room 15",
+   "teacher": "Dr. Gaurav Sharma",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298210298urw",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "PC++",
+   "day": "Wednesday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "Room 09",
+   "teacher": "Mr. Nimesh Yadav",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298265541bz6",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "SEC",
+   "day": "Wednesday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298340567faw",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "PC++",
+   "day": "Thursday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "CS Lab 1",
+   "teacher": "Mr. Nimesh Yadav",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298439932jna",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "TCAL",
+   "day": "Thursday",
+   "start": "11:45",
+   "end": "12:45",
+   "room": "Room 13",
+   "teacher": "Dr. Gaurav Sharma",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298591944hdm",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "MECHANICS LAB",
+   "day": "Thursday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "Physics Lab 1 & 2",
+   "teacher": "Dr. Sanjay Kumar",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298662335x52",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "TCAL",
+   "day": "Friday",
+   "start": "09:45",
+   "end": "10:45",
+   "room": "Room 15",
+   "teacher": "Dr. Gaurav Sharma",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298727577rcn",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "PC++",
+   "day": "Friday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "CS Lab 1",
+   "teacher": "Mr. Nimesh Yadav",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298791746o9u",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "VAC",
+   "day": "Friday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793298814723fbk",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "subject": "AEC",
+   "day": "Friday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17932989874662ev",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "WAVES & OSCILLATIONS THEORY",
+   "day": "Monday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "Room 2",
+   "teacher": "Dr. Ranjeet Singh",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299043238xiy",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "MECHANICS LAB",
+   "day": "Monday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "",
+   "teacher": "Dr. Meenu Mohil, Dr. Satya Prakash Yadav, Mr. Pawan Kumar",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299151356qrp",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "GE",
+   "day": "Monday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299268775tzt",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "WAVES & OSCILLATIONS LAB",
+   "day": "Wednesday",
+   "start": "08:45",
+   "end": "12:45",
+   "room": "Physics Lab 1 & 2",
+   "teacher": "Dr. Satya Prakash Yadav, Mr. Pawan Kumar",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299338508lm1",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "GE",
+   "day": "Tuesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299412952cy7",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "MP-I THEORY",
+   "day": "Tuesday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "Room 2",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299451664qg2",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "VAC",
+   "day": "Tuesday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299481508u53",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "SEC",
+   "day": "Wednesday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299533460h7p",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "MECAHNICS THEORY",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "Room 4",
+   "teacher": "Mr. Pawan Kumar",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299644892q1y",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "MP-I LAB",
+   "day": "Friday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "WFC-II",
+   "teacher": "Prof. Sanjeeta Rani, Dr. Dinesh Kr. Verma",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299676781flz",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "VAC",
+   "day": "Friday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299696195yi8",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "AEC",
+   "day": "Friday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17932997414090g9",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "MECAHNICS THEORY",
+   "day": "Saturday",
+   "start": "10:45",
+   "end": "11:45",
+   "room": "Room 2",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793299783433l5j",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "MP-I THEORY",
+   "day": "Saturday",
+   "start": "11:45",
+   "end": "12:45",
+   "room": "Room 2",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "179329981788743d",
+   "course": "B. Sc. (Honours) Physics",
+   "subject": "AEC CLUSTER",
+   "day": "Saturday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17933009347308so",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "ELEMENTARY REAL ANALYSIS",
+   "day": "Monday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "Room 13",
+   "teacher": "Dr. Vatsla Kohli",
+   "year": "1st year"
+  },
+  {
+   "id": "1793300961561nd1",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "",
+   "day": "",
+   "start": "10:45",
+   "end": "",
+   "room": "",
+   "teacher": ""
+  },
+  {
+   "id": "1793301157255rk7",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "PROBABILITY & STATISTICS",
+   "day": "Monday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "Room 13",
+   "teacher": "Prof. Chaman Singh",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301220133ghd",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "GE",
+   "day": "Monday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301348277guw",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "GE",
+   "day": "Tuesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17933013843751mp",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "ELEMENTARY REAL ANALYSIS",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "11:45",
+   "room": "Room 13",
+   "teacher": "Dr. Vatsla Kohli",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301433256qo8",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "PROBABILITY & STATISTICS",
+   "day": "Tuesday",
+   "start": "11:45",
+   "end": "12:45",
+   "room": "Room 13",
+   "teacher": "Prof. Chaman Singh",
+   "year": "1st year"
+  },
+  {
+   "id": "179330151446810j",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "ALGEBRA",
+   "day": "Tuesday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "Room 13",
+   "teacher": "Ms. Seema Gupta",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301550963zrq",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "VAC",
+   "day": "Tuesday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301612904c11",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "ALGEBRA",
+   "day": "Wednesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "Room 13",
+   "teacher": "Ms. Seema Gupta",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301644279rzf",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "ELEMENTARY REAL ANALYSIS",
+   "day": "Wednesday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "13",
+   "teacher": "Dr. Vatsla Kohli",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301671219ehl",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "SEC",
+   "day": "Wednesday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301745755r4a",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "PROBABILITY & STATISTICS LAB",
+   "day": "Thursday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "WFC",
+   "teacher": "Prof. Chaman Singh, Ms. Jyoti Kohli",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301799600k8m",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "ALGEBRA",
+   "day": "Friday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "Room 13",
+   "teacher": "Ms. Seema Gupta",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301832506qhb",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "ELEMENTARY REAL ANALYSIS (T)",
+   "day": "Friday",
+   "start": "10:45",
+   "end": "11:45",
+   "room": "13",
+   "teacher": "Dr. Vatsla Kohli",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301852741p9c",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "VAC",
+   "day": "Friday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301871131o4c",
+   "course": "B. Sc. (Honours) Mathematics",
+   "subject": "AEC",
+   "day": "Friday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793301948232p10",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "PROGRAMMING WITH PYTHON",
+   "day": "Monday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "Room 7",
+   "teacher": "Prof. Ravneet Kaur",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302049625cip",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "GE",
+   "day": "Monday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302116636qqv",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "GE",
+   "day": "Tuesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17933022940442z1",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "PYTHON, SEM DEV, CKT TH",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "WFC, E. Lab 1 & 2",
+   "teacher": "Prof. Ravneet Kaur, Prof. Anju Agrawal, Prof. Udaibir Singh",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302400986t0h",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "PYTHON, SEM DEV, CKT TH",
+   "day": "Tuesday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "WFC, E. Lab 1 & 2",
+   "teacher": "Prof. Ravneet Kaur, Prof. Anju Agrawal, Dr. Vishal Dhingra",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302437924nx9",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "VAC",
+   "day": "Tuesday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302493493zge",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "SEMICONDUCTOR DEVICES",
+   "day": "Wednesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "Room 7",
+   "teacher": "Prof. Anju Agrawal",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302596560g0i",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "CIRCUIT THEORY & NET ANAL.",
+   "day": "Wednesday",
+   "start": "11:45",
+   "end": "12:45",
+   "room": "Room 11",
+   "teacher": "Dr. Vishal Dhingra",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302619509kkq",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "SEC",
+   "day": "Wednesday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302647850o41",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "CIRCUIT THEORY & NET ANAL.",
+   "day": "Thursday",
+   "start": "11:45",
+   "end": "12:45",
+   "room": "Room 7",
+   "teacher": "Dr. Vishal Dhingra",
+   "year": "1st year"
+  },
+  {
+   "id": "17933027594618ry",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "PYTHON, SEM DEV, CKT TH",
+   "day": "Thursday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "WFC, E. Lab 1 & 2",
+   "teacher": "Prof. Ravneet Kaur, Prof. Udaibir Singh, Dr. Vishal Dhingra",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302816014vzp",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "PROGRAMMING WITH PYTHON",
+   "day": "Friday",
+   "start": "08:45",
+   "end": "09:45",
+   "room": "Room 11",
+   "teacher": "Prof. Ravneet Kaur",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302858136ue0",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "CIRCUIT THEORY & NET ANAL.",
+   "day": "Friday",
+   "start": "11:45",
+   "end": "12:45",
+   "room": "Room 7",
+   "teacher": "Dr. Vishal Dhingra",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302887893pon",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "VAC",
+   "day": "Friday",
+   "start": "14:00",
+   "end": "15:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302910858omy",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "AEC",
+   "day": "Friday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302959211nmm",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "SEMICONDUCTOR DEVICES",
+   "day": "Saturday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "Room 7",
+   "teacher": "Prof. Anju Agrawal",
+   "year": "1st year"
+  },
+  {
+   "id": "1793302987171i7y",
+   "course": "B. Sc. (Honours) Electronics",
+   "subject": "AEC CLUSTER",
+   "day": "Saturday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793295197397ojd",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "Mechanics Theory",
+   "day": "Monday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "5",
+   "teacher": "Dr. Priti Goyal",
+   "year": "1st year"
+  },
+  {
+   "id": "1793295249767m8c",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "GE",
+   "day": "Monday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793295316838mll",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "GE",
+   "day": "Tuesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793295436706866",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "Calculus Tutorial ",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "11:45",
+   "room": "15",
+   "teacher": "Ms Seema Gupta",
+   "year": "1st year"
+  },
+  {
+   "id": "17932956032302jr",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "Calculus",
+   "day": "Tuesday",
+   "start": "11:45",
+   "end": "15:00",
+   "room": "",
+   "teacher": "Mr. Abdullah ",
+   "year": "1st year"
+  },
+  {
+   "id": "1793295646903gbz",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "VAC",
+   "day": "Tuesday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793295739054y99",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "Network Analysis Theory",
+   "day": "Wednesday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "4",
+   "teacher": "Dr. Ambika Negi",
+   "year": "1st year"
+  },
+  {
+   "id": "17932957823595g8",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "SEC",
+   "day": "Wednesday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793295981330qwf",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "Mechanics Lab",
+   "day": "Thursday",
+   "start": "08:45",
+   "end": "12:45",
+   "room": "Lab [ | / || ]",
+   "teacher": "Dr. Shalu Danda, Dr. Manish Verma, Prof. Arijit Chowdhuri, Dr. Ranjeet Singh ",
+   "year": "1st year"
+  },
+  {
+   "id": "1793296058849d7f",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "Calculus",
+   "day": "Thursday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "15",
+   "teacher": "Mr. Abdullah",
+   "year": "1st year"
+  },
+  {
+   "id": "1793296250052ej4",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "Network Analysis Lab ",
+   "day": "Friday",
+   "start": "08:45",
+   "end": "12:45",
+   "room": "Physics Lab III ",
+   "teacher": "Prof Arijit Chowdhuri, Prof. Rachna Joshi, Dr. Sanjay Kumar",
+   "year": "1st year"
+  },
+  {
+   "id": "17932965535266o2",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "VAC",
+   "day": "Friday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17932966195363z7",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "AEC",
+   "day": "Friday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17932967167810wa",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "subject": "Hindi B",
+   "day": "Saturday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "18",
+   "teacher": "Mr. Mehraj Ali",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305255542wb2",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "OOPP",
+   "day": "Monday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "6",
+   "teacher": "Prof. Harita Ahuja",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305291134xyh",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "GE",
+   "day": "Monday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305328337pkb",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "GE",
+   "day": "Tuesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305407244um7",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "CSA",
+   "day": "Tuesday",
+   "start": "11:45",
+   "end": "12:45",
+   "room": "9",
+   "teacher": "Prof. Chandra Kanta Samal",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305569459sja",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "OOPP/CSA/MC",
+   "day": "Tuesday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "CS Lab [II/III]",
+   "teacher": "Prof. Harita Ahuja, Prof. Chandra Kanta Samal, Ms Amrita",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305602355mol",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "VAC",
+   "day": "Tuesday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305655916jhh",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "MC ",
+   "day": "Wednesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "6",
+   "teacher": "Ms Amrita",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305751238cg3",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "OOPP/CSA",
+   "day": "Wednesday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "CS Lab 1, CS New Lab ",
+   "teacher": "Prof. Chandra Kanta Samal, Ms Amrita",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305778970uf1",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "SEC",
+   "day": "Wednesday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305837523r3r",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "OOPP",
+   "day": "Friday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "CS New Lab ",
+   "teacher": "Prof. Harita Ahuja",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305895125dqe",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "CSA",
+   "day": "Friday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "9",
+   "teacher": "Prof. Chandra Kanta Samal",
+   "year": "1st year"
+  },
+  {
+   "id": "17933059268034bj",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "VAC ",
+   "day": "Friday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793305962242zhk",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "AEC",
+   "day": "Friday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306010491oao",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "MC",
+   "day": "Saturday",
+   "start": "08:45",
+   "end": "09:45",
+   "room": "6",
+   "teacher": "Ms Amrita",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306042393h1d",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "OOPP",
+   "day": "Saturday",
+   "start": "09:45",
+   "end": "10:45",
+   "room": "6",
+   "teacher": "Prof. Harita Ahuja",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306137743a6g",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "OOPP/CSA/MC",
+   "day": "",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "CS Lab [I/II/III]",
+   "teacher": "Prof. Harita Ahuja, Prof. Chandra Kanta Samal"
+  },
+  {
+   "id": "1793306172740n12",
+   "course": "B. Sc. (Honours) Computer Science",
+   "subject": "AEC",
+   "day": "Saturday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306294782uy1",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "CoE",
+   "day": "Monday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "23",
+   "teacher": "Dr. Neelgagan Singh",
+   "year": "1st year"
+  },
+  {
+   "id": "17933063489744d6",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "BoC",
+   "day": "Monday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "23",
+   "teacher": "Prof. Seema Makhija ",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306377339adf",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "GE",
+   "day": "Monday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "179330640330690p",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "GE",
+   "day": "Tuesday",
+   "start": "08:45",
+   "end": "10:45",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306511375kwr",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "NC",
+   "day": "Tuesday",
+   "start": "10:45",
+   "end": "12:45",
+   "room": "23",
+   "teacher": "Prof. Sarita Kumar",
+   "year": "1st year"
+  },
+  {
+   "id": "17933065544991ay",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "Mentorship",
+   "day": "Tuesday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306580314grs",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "VAC",
+   "day": "Tuesday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306706835z7h",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "CoE Lab ",
+   "day": "Wednesday",
+   "start": "08:45",
+   "end": "12:45",
+   "room": "ZL - 1 & 2",
+   "teacher": "Dr. Neelgagan Singh, Mr. VIneet Girdharwal, Shankhla",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306732821c8x",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "SEC",
+   "day": "Wednesday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306832989n7e",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "BoC Lab ",
+   "day": "Thursday",
+   "start": "10:45",
+   "end": "15:00",
+   "room": "ZL - 1 & 2",
+   "teacher": "Prof. Ravi Toteja, Prof. Seema Makhija, Zoology Guest",
+   "year": "1st year"
+  },
+  {
+   "id": "1793306995764j4d",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "NC Lab ",
+   "day": "Friday",
+   "start": "08:45",
+   "end": "12:45",
+   "room": "ZL - 1 & 2",
+   "teacher": "Prof. Sarita Kumar, Dr. Sweety Shrimali, Zoology Guest",
+   "year": "1st year"
+  },
+  {
+   "id": "1793307028706rg7",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "VAC",
+   "day": "Friday",
+   "start": "13:00",
+   "end": "15:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "179330705666498a",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "AEC",
+   "day": "Friday",
+   "start": "15:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793307078910ond",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "SEC",
+   "day": "Saturday",
+   "start": "08:45",
+   "end": "12:45",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17933071011254ku",
+   "course": "B. Sc. (Honours) Zoology",
+   "subject": "AEC",
+   "day": "Saturday",
+   "start": "13:00",
+   "end": "17:00",
+   "room": "",
+   "teacher": "",
+   "year": "1st year"
+  }
+ ],
+ "resources": [
+  {
+   "id": "17930371591677z7",
+   "title": "Curriculum",
+   "course": "B.Sc. (Honours) Biomedical Sciences",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/dr-br-ambedkar-center-for-biomedical-research/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793037234302t3g",
+   "title": "Curriculum",
+   "course": "B.Sc. (Honours) Botany",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/department-of-botany/",
+   "desc": ""
+  },
+  {
+   "id": "1793037261124iwt",
+   "title": "Curriculum",
+   "course": "B.Sc. (Honours) Chemistry",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/department-of-chemistry/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793037284605bi4",
+   "title": "Curriculum",
+   "course": "B. Sc. (Honours) Computer Science",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/department-of-computer-science/",
+   "desc": ""
+  },
+  {
+   "id": "1793037326201p9o",
+   "title": "Curriculum",
+   "course": "B. Sc. (Honours) Electronics",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/department-of-electronics-science/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17930373713823t5",
+   "title": "Curriculum",
+   "course": "B. Sc. (Honours) Mathematics",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/department-of-mathematics/",
+   "desc": ""
+  },
+  {
+   "id": "1793037490429p78",
+   "title": "Curriculum",
+   "course": "B. Sc. (Honours) Physics",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/department-of-physics-and-astrophysics/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17930375180849sy",
+   "title": "Curriculum",
+   "course": "B. Sc. (Honours) Zoology",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/department-of-zoology/",
+   "desc": ""
+  },
+  {
+   "id": "1793037544932g0i",
+   "title": "Curriculum",
+   "course": "B.Com (Honours)",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/department-of-commerce/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17930375872622mm",
+   "title": "Curriculum",
+   "course": "B.Sc. Life Sciences",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/bsc-life-science/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793037624104vf7",
+   "title": "Curriculum",
+   "course": "B.Sc. Physical Sciences with Chemistry",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/physical-sciences/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "179303765464610b",
+   "title": "Curriculum",
+   "course": "B.Sc. Physical Sciences with Computer Science",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/b-sc-prog-physical-science-with-computer-science/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "1793037692275jvv",
+   "title": "Curriculum",
+   "course": "B.Sc. Physical Sciences with Electronics",
+   "type": "Other",
+   "link": "https://academicaffairs.du.ac.in/syllabi/b-sc-prog-physical-science-with-electronics/",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17931588356888j2",
+   "title": "Curriculum",
+   "course": "M.Sc. Chemistry",
+   "type": "Other",
+   "link": "https://www.du.ac.in/du/uploads/RevisedSyllabi1/Annexure-198%20M.Sc.%20Chemistry%2018July%202019%20Final.pdf",
+   "desc": "",
+   "year": "1st year"
+  },
+  {
+   "id": "17931589104896bl",
+   "title": "Curriculum",
+   "course": "M.Sc. Maths",
+   "type": "Other",
+   "link": "https://www.du.ac.in/du/uploads/Revi_syll_19082019/19082019_M.A. M.Sc. Mathematics.pdf",
+   "desc": "",
+   "year": "1st year"
+  }
+ ],
+ "faculty": [
+  {
+   "id": "17932910441040ir",
+   "name": "Mehtab Alam",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932911776770c2",
+   "name": "Dr. Preeti Marwaha",
+   "role": "Associate Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291245567e4h",
+   "name": "Prof. Sharanjit Kaur",
+   "role": "Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291265717b10",
+   "name": "Prof. Vibha Gaur",
+   "role": "Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291310911wbo",
+   "name": "Prof. Sunita Narang",
+   "role": "Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291352367ky8",
+   "name": "Prof. Harita Ahuja",
+   "role": "Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932913763032iz",
+   "name": "Prof. Chandra kanta",
+   "role": "Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291410480hyk",
+   "name": "Ms. Priyanka Sharma",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "179329155202716q",
+   "name": "Ms. Nishu Singh",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291607701o4e",
+   "name": "Ms. Shiva Saini",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291686122jrw",
+   "name": "Ms. Gunjan Rani",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291753663ze0",
+   "name": "Ms. komal Chowdhry",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291833344i7w",
+   "name": "​Dr. Pratibha Agrawal ",
+   "role": " Assistant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291864009mov",
+   "name": "Mr. Nimesh Yadav",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "179329188896841w",
+   "name": "Dr. Nidhi Seth ",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932919192322d9",
+   "name": "Dr. Rameshwar Chauhan",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291953551alz",
+   "name": "[Sunita] Chaukiyal",
+   "role": "Technical Assistant",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793291993252smu",
+   "name": "Ms. Amrita ",
+   "role": "Assisstant Professor",
+   "dept": "Computer Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292169476qgw",
+   "name": "Dr. Chaman Singh",
+   "role": "Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292253236744",
+   "name": "​Prof. Sada Nand Prasad ",
+   "role": "Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932922859938eh",
+   "name": "​Dr. Laxmi Narain",
+   "role": "Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292310059bqn",
+   "name": "Dr. Vatsla Kohli",
+   "role": "Associate Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292348796vma",
+   "name": "​Prof. Seema Gupta ",
+   "role": "Associate Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292373486hul",
+   "name": "​Prof. Gaurav Sharma",
+   "role": "Associate Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292397554yts",
+   "name": "​Dr. Sarita Agarwa",
+   "role": "Assisstant Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292417012rec",
+   "name": "​Dr. Deo Datta Arya",
+   "role": "Assistant Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932925197377v4",
+   "name": "Prof. Manisha Verma ",
+   "role": "Professor",
+   "dept": "Physics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292542718mxu",
+   "name": "Prof. Rachna Joshi ",
+   "role": "Professor",
+   "dept": "Physics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292590074dl9",
+   "name": "Dr. Shalu Dhanda",
+   "role": "Associate Professor",
+   "dept": "Physics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292610458nl5",
+   "name": "​Dr. Meenu Mohil",
+   "role": "Associate Professor",
+   "dept": "Physics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292633801j8z",
+   "name": "Dr. Priti Goyal ",
+   "role": "Associate Professor",
+   "dept": "Physics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292670632gl8",
+   "name": "​Dr. Ambika ",
+   "role": "Assistant Professor",
+   "dept": "Physics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292696129tbm",
+   "name": "Dr. Pawan Kumar",
+   "role": "Assisstant Professor",
+   "dept": "Physics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292732845rpn",
+   "name": "Dr. Satya Prakash Yadav",
+   "role": "Assisstant Professor",
+   "dept": "Physics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932928894607k7",
+   "name": "Dr.  Umi Bajpai",
+   "role": "Professor",
+   "dept": "Biomedical Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793292927890okt",
+   "name": "Dr. Gagan Dhawan",
+   "role": "Professor",
+   "dept": "Biomedical Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793294932767be0",
+   "name": "Dr. Monika Bhattacharya",
+   "role": "Professor",
+   "dept": "Electronics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793295015095f14",
+   "name": "Prof. Amit Garg",
+   "role": "Professor",
+   "dept": "Electronics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793295062482b7z",
+   "name": "Dr. Rajesh Chaudhary",
+   "role": "Professor",
+   "dept": "Biomedical Science",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932950882262et",
+   "name": "Ms. Sadhna Gupta",
+   "role": "Professor",
+   "dept": "English",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "179329511734101w",
+   "name": "Dr. Roopesh Teri",
+   "role": "Professor",
+   "dept": "Mathematics",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793295160438nxo",
+   "name": "Ms. Rupali  Pabreja",
+   "role": "Professor",
+   "dept": "Commerce",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793295620748m3k",
+   "name": "Dr. Geetu Gambhir",
+   "role": "Associate Professor",
+   "dept": "Chemistry",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932956682846q3",
+   "name": "Dr. Vikrant Kumar Atri",
+   "role": "Assisstant Professor",
+   "dept": "Chemistry",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793295742779h27",
+   "name": "Ms. Surinder Kaur",
+   "role": "Professor",
+   "dept": "Commerce",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793295847287bas",
+   "name": "Dr. Anupama Shukla",
+   "role": "Proofessor",
+   "dept": "Botany",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "1793295871242446",
+   "name": "Dr. M.S. Rajeswari",
+   "role": "Associate Professor",
+   "dept": "Botany",
+   "email": "",
+   "office": ""
+  },
+  {
+   "id": "17932959708224vw",
+   "name": "Prof. Yasheswar",
+   "role": "Professor",
+   "dept": "Botany",
+   "email": "",
+   "office": ""
+  }
+ ],
+ "depts": [
+  {
+   "id": "179329095680810n",
+   "name": "Computer Science",
+   "tip": "Prof. Sharanjit Kaur\n"
+  },
+  {
+   "id": "17932920891209wl",
+   "name": "Mathematics",
+   "tip": "Dr. Roopesh Teri\n\n"
+  },
+  {
+   "id": "1793292489998iz0",
+   "name": "Physics",
+   "tip": "Prof. Manisha Verma\n"
+  },
+  {
+   "id": "1793292786803m4y",
+   "name": "Biomedical Science",
+   "tip": "Dr. Rajesh Chaudhary"
+  },
+  {
+   "id": "1793294681187rkr",
+   "name": "Electronics",
+   "tip": "Prof. Amit Garg\n"
+  },
+  {
+   "id": "1793294733187z5d",
+   "name": "Zoology",
+   "tip": "Mr. Ravinder Kumar  Singh"
+  },
+  {
+   "id": "1793294766587p03",
+   "name": "English",
+   "tip": "Ms. Sadhna Gupta\n"
+  },
+  {
+   "id": "1793294829335iux",
+   "name": "Chemistry",
+   "tip": "Prof. Sunita Hooda\n"
+  },
+  {
+   "id": "1793294895091cbm",
+   "name": "Commerce",
+   "tip": "Ms. Rupali  Pabreja"
+  },
+  {
+   "id": "1793295816554jej",
+   "name": "Botany",
+   "tip": "Prof. Yasheswar"
+  }
+ ],
+ "societies": [
+  {
+   "id": "17931591181571cg",
+   "name": "SPIE",
+   "desc": "Convenor : Dr. Amit Garg (Electronics)\n\nSPIE ANDC is a student chapter at Acharya Narendra Dev College, University of Delhi, dedicated to promoting optics, photonics, scientific research, and technological innovation. Established in August 2010, the chapter provides students with opportunities to explore beyond classroom learning through hands-on workshops, seminars, conferences, competitions, research projects, and outreach programmes.\n\nWith a focus on practical learning, collaboration, and skill development, SPIE ANDC encourages students to experiment with new ideas, work on innovative projects, interact with experts, and develop their technical and professional abilities. The chapter welcomes students from Acharya Narendra Dev College and the wider University of Delhi community who are passionate about science, technology, and research.\n\nFor more details, please visit the official website : spieandc.org\n"
+  },
+  {
+   "id": "1793159291534xdk",
+   "name": "Maayra (Dance Society)",
+   "desc": "Convenor : Mr Abhay Pratap Singh (Zoology) \n\nMaayra, the Dance Society of Acharya Narendra Dev College, was formed in 2016. It is basically a Western dance society but it also performs folk dances at various college events like Garba Eve, Diwali Mela, etc. The members of the Society also perform at various inter-college competitions organised by the different colleges of the University of Delhi.\n\nIt welcomes each and every student even if they don't have any background of dance. The senior members teach the juniors from scratch and all they need to do is put their heart into it for two hours a day. They not only teach dance but also leadership skills, team work and management in the process. Participating in different inter-college events gives one a lot of exposure which ultimately boosts the confidence level. Maayra is gradually becoming one of the most popular Societies among the students."
+  },
+  {
+   "id": "179315934360150l",
+   "name": "Dhun (Music Society)",
+   "desc": "Convenor : Dr Ambika (Physics)\n\nDHUN, the Music Society of Acharya Narendra Dev College.\nOver the years, Dhun’s talented singers have performed at prestigious institutions in India like IIT Delhi and Mumbai, AIIMS Delhi, for various competitive and non -competitive events and have won numerous prizes and accolades. One of its singers has also represented India in South Korea. The Society also conducts workshops and training sessions for the newly inducted members. The members of Dhun put up shows at some major events in the college like Diwali Mela, Teacher’s Day, etc. Along with the Students’ Council of ANDC, it has organized various music competitions from group singing to instrumental, Battle of Bands etc. and hosted teams from different colleges/institutions during Leiothrixx, the annual fest of the college."
+  },
+  {
+   "id": "1793159385143pt5",
+   "name": "Dhwani (Theatre Society)",
+   "desc": "Convenor : Ms. Bhumika Chauhan (Department of Zoology)\n\nThe College Theatre Society, DHWANI - the theatre society allows the students to showcase their artistic talent and creative skills. Besides routine skits, street plays etc., Dhwani also nurtures personal growth by inculcating a sense of responsibility, trust and resourcefulness. In order to empower students with self-confidence and effective communication the College believes in using theatre as an enabling medium. Theatre also allows one to hone skills to promote effective communication, dynamic leadership, critical thinking and decision-making, besides the ability to think creatively and act confidently through acting, improvisations, performances and scripting. The college has staged nine annual theatre productions - ‘सौ में लगा धागा', ‘यह दाग दाग उजाला’, ‘खुलजा सिम सिम ', ‘Spartacus - The Broken Shadows’, ‘Kasauti- The Quest for Truth’, ‘Wajood - Men Without Shadows’, ‘Ajab Nagaria Gajab Tamasa’, ‘तुगलक’ and `लीला' since 2011 to give students a platform for showcasing their acting skills. The participants have realized that theatre has helped them in building their confidence and overcoming hesitations and stage-fear, thus acquiring proficiency and dexterity, developing their personality overall."
+  },
+  {
+   "id": "1793159444516ywz",
+   "name": "Paritantra (Eco-Club)",
+   "desc": "Convenor : Mr. Abhay Pratap Singh (Department of Zoology)\n\nParitantra – The Eco Club of ANDC\nParitantra, the Eco Club of Acharya Narendra Dev College, promotes environmental awareness and sustainable living through workshops, campaigns, rallies, poster-making competitions, street plays, and conservation drives.\n\nIts major initiatives include \"waste segregation, paper recycling, reducing single-use plastics, anti-cracker campaigns, water conservation, and environmental health awareness\". The club also celebrates World Environment Day every year through the \"ANDC with Nature\" initiative, encouraging students to contribute towards a cleaner, greener, and more sustainable future."
+  },
+  {
+   "id": "1793159472940tqk",
+   "name": "TARK (Debating Society)",
+   "desc": "TARK, the Debating Society of ANDC, has been one of the most active Societies of the college. Its name has been derived from the initial letters of the words: Think, Argue, Refute, and Kindle. During its journey of five years, TARK has achieved huge success with its members having won various prizes at the college as well as national level.\n\nThe main motive of the Society is to help students to become good and confident speakers. Although the Society conducts auditions to select its members, for the benefit of the students, it follows a policy of no rejection and divides the members into different groups on the basis of their performance. Their speaking skill is evaluated by experienced teachers. As soon as the students gain proficiency, they are promoted within the groups.\n\nTARK organizes regular workshops and practise sessions to give the members practise of the various forms of debating. The students are taught different forms of speaking and provided opportunities to practise them in both English and Hindi. They represent ANDC at different inter-college competitions to prove their mettle. All the members and concerned teachers help the students to nurture and develop their speaking skills. The Society also organizes Aagman, the Freshers’ Debate and Tarkash, its annual festival, to encourage and provide a platform to the students to showcase their talent, especially their speaking skills. TARK is one of the most popular Societies in the college. "
+  },
+  {
+   "id": "1793159529442rbu",
+   "name": "Sashakt (Society for Women’s Empowerment)",
+   "desc": "Convenor : Prof. Anita Narang (Department of Botany)\n\n\"Sashakt – The Women’s Empowerment Society of ANDC\"\nEstablished in 2003, Sashakt works towards women’s empowerment, gender equality, and the overall development of female students and faculty members at Acharya Narendra Dev College. Its three main objectives are to \"Sensitize, Educate, and Empower\".\n\nThe society organises seminars and workshops on women’s rights, sexual harassment laws, gender-based violence, health and hygiene, and self-defence. It also provides counselling and promotes awareness about preventing and addressing harassment and gender-based discrimination.\n\nSashakt has also partnered with \"Breakthrough Trust\" through an MoU to promote gender sensitization and educate students about gender equality, sexual harassment, violence, and related rights and laws."
+  },
+  {
+   "id": "1793159629229y2t",
+   "name": "National Service Scheme (NSS)",
+   "desc": "Convenor : Dr Rashmi Sharma (Department of Botany)\n\nNational Service Scheme (NSS@ANDC)\nNSS@ANDC is a unit of the Delhi University NSS Centre that promotes community service and social responsibility among students under the motto \"Not Me But You.”\n\nThe unit organizes cleanliness and plantation drives, blood donation camps, yoga sessions, road safety workshops, anti-plastic campaigns, and awareness programmes on health, literacy, vaccination, and women’s welfare.\n\nThrough its \"Sahyog Diwali Mela\" NSS supports NGOs working with people with disabilities, orphans, and the elderly. Volunteers also work in five adopted slums and villages, helping educate children, spread health awareness, and improve living conditions.\n\nANDC students can join NSS after clearing the selection round. Volunteers are expected to contribute \"120 work hours\" to continue from the first year into the second year."
+  },
+  {
+   "id": "1793159672358sk1",
+   "name": "SPICMACAY",
+   "desc": "Convenor : Dr. Shalu Mahajan (Department of commerce)\n\nThe Society for the Promotion of Indian Classical Music and Culture Amongst the Youth (SPICMACAY) is a non-profit organization which promotes Indian classical music, dance and other aspects of Indian culture. It is a movement with chapters in over 300 towns and cities all over the world. It seeks to foster the exchange of traditional Indian values and to generate awareness about the cultural traditions and heritage of India. In order to achieve its goals, SPICMACAY organizes concerts, lectures, demonstrations, informal discussions and seminars. These are hosted by local chapters of the organization. Thus, its work is educational in spirit and character, and it locates itself in educational institutions.\n\nANDC has an active SPICMACAY unit that organizes performances by stalwarts of Indian classical music and culture. Many distinguished maestros like Rajan and Sajan Mishra, Pandit Vishwa Mohan Bhatt, Ashwani Bhide, Wadali Brothers, Ustad Mazhar Ali Khan and Ustad Jawaad Ali Khan, Ritesh and Rajneesh Mishra, Pandit Sanjeev Abhyankar, Aashish Khan have performed in the college. In addition, workshops for Indian traditional art forms like Madhubani and Kalamkari have also been organized. Further, movies of world-renowned directors like Satyajit Ray, Ingmar Bergmann and Charlie Chaplin have been screened by the SPICMACAY chapter at ANDC."
+  },
+  {
+   "id": "1793159706001pqn",
+   "name": "PICFIE (Photography Society)",
+   "desc": "Convener : Mr. Abhay Pratap Singh (Zoology)\n\nThrough the lens, PICFIE believes in conveying snippets of nature, moments of life, expressions, happiness, success, celebration, learnings or whatever we can capture and portray from our ‘point of view’.\n\nThe Society instils the culture of art and brings out hidden talent and interest for photography in students. Students develop their artistic vision and technical capabilities through activities organized by the society such as workshops, photo walks, talks etc. They also get to learn and exhibit their photography skills by participation in competition events in other organizations."
+  }
+ ],
+ "places": [
+  {
+   "id": "1793302624633pxj",
+   "name": "Sports Ground",
+   "info": "",
+   "x": 88.99,
+   "y": 45.13
+  },
+  {
+   "id": "17933027339726s8",
+   "name": "Badminton Court",
+   "info": "\n",
+   "x": 79.3,
+   "y": 18.1
+  },
+  {
+   "id": "1793302749247uk0",
+   "name": "Lawn 1 and Lawn 2",
+   "info": "\n",
+   "x": 39.19,
+   "y": 72.65
+  },
+  {
+   "id": "1793302798732s7v",
+   "name": "Botany Department",
+   "info": "Botany Lawns\nBotany Labs",
+   "x": 43.42,
+   "y": 30.2
+  },
+  {
+   "id": "1793302870101pzr",
+   "name": "Research Wing",
+   "info": "",
+   "x": 19.95,
+   "y": 22.38
+  },
+  {
+   "id": "1793303010997pl0",
+   "name": "Administration and Accounts ",
+   "info": "",
+   "x": 49.15,
+   "y": 65.59
+  },
+  {
+   "id": "1793303039716ydx",
+   "name": "Library and WFC",
+   "info": "Library --> Ground Floor \nWFC --> First Floor",
+   "x": 74.12,
+   "y": 59.24
+  },
+  {
+   "id": "17936815616321nj",
+   "name": "Electronics and Computer Science Department",
+   "info": "Electronics Department --> Ground Floor\nComputer Science Department --> First Floor",
+   "x": 47.51,
+   "y": 49.66
+  },
+  {
+   "id": "17936815901701ng",
+   "name": "Canteen",
+   "info": "",
+   "x": 32.64,
+   "y": 46.03
+  }
+ ],
+ "holidays": [
+  {
+   "id": "1793297597909ba8",
+   "date": "2026-11-08",
+   "title": "Diwali",
+   "note": ""
+  },
+  {
+   "id": "17932976211996gn",
+   "date": "2026-11-24",
+   "title": "Guru Nanak's Birthday",
+   "note": ""
+  },
+  {
+   "id": "1793297637208jzz",
+   "date": "2026-12-25",
+   "title": "Christmas Day",
+   "note": ""
+  }
+ ],
+ "notices": [],
+ "socEvents": [],
+ "socWins": [],
+ "socLinks": [
+  {
+   "id": "1798639052813lpo",
+   "url": "https://www.instagram.com/picfie.andc/",
+   "platform": "Instagram",
+   "username": "",
+   "sid": "1793159706001pqn"
+  }
+ ]
+}
